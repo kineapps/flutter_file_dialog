@@ -51,7 +51,7 @@ android {
     }
 }
 
-// Flutter applies the Kotlin Gradle Plugin to this plugin only when built-in
+// Flutter applies the app's Kotlin Gradle Plugin to this plugin when built-in
 // Kotlin is off (AGP < 9 or android.builtInKotlin=false). The plugin must not
 // apply KGP itself: Flutter flags any `apply plugin: 'kotlin-android'` line in
 // this file, even inside a branch that never runs.
